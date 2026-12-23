@@ -79,7 +79,8 @@ function go(changes, announce = true) {
     const start = performance.now();
     const long = FIGURE.glideMs ?? 700;
     const tick = (now) => {
-      const p = Math.min(1, (now - start) / long);
+      // The first frame can carry a time from just before the start: a motion never goes back beyond where it began.
+      const p = Math.min(1, Math.max(0, now - start) / long);
       const e = 1 - (1 - p) ** 3;
       const seen = { ...state };
       for (const k of glide) seen[k] = before[k] + (state[k] - before[k]) * e;
