@@ -1,0 +1,21 @@
+slug: sketch-of-the-analytical-engine
+title: Sketch of the Analytical Engine
+subtitle: Invented by Charles Babbage, with the translator’s Notes
+primaryLocale: en
+locales: [en]
+contributors:
+  - { name: Luigi Federico Menabrea, role: author }
+  - { name: Ada Lovelace, role: author }
+  - { name: Ada Lovelace, role: translator }
+contents:
+  - lv-001
+  - lv-002
+  - lv-010
+  - lv-101
+  - lv-102
+  - lv-103
+  - lv-104
+  - lv-105
+  - lv-106
+  - lv-107
+  - lv-108

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "three-dials",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/254",
+  "minHeightPx": 352,
+  "maxPayloadKb": 128,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 14,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "at-nine",
+      "label": {
+        "en": "The needles stand at 9, 5 and 2.",
+        "es-MX": "Las agujas marcan 9, 5 y 2."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/at-nine.svg",
+      "format": "svg"
+    },
+    {
+      "id": "at-sixteen",
+      "label": {
+        "en": "C has struck twice and B seven times: A shows 16, the square of 4.",
+        "es-MX": "C golpeó dos veces y B siete: A marca 16, el cuadrado de 4."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/at-sixteen.svg",
+      "format": "svg"
+    },
+    {
+      "id": "at-a-hundred",
+      "label": {
+        "en": "After fourteen turns A has gone all the way round and shows 100, the square of 10.",
+        "es-MX": "Tras catorce turnos, A dio la vuelta completa y marca 100, el cuadrado de 10."
+      },
+      "params": {
+        "step": 14
+      },
+      "file": "plates/at-a-hundred.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three dials with a needle each. C strikes twice and moves the needle of B; B strikes as many times as it shows and moves the needle of A. A goes from one square number to the next, and nothing has been multiplied.",
+      "es-MX": "Tres carátulas con su aguja. C golpea dos veces y mueve la aguja de B; B golpea tantas veces como marca y mueve la aguja de A. A pasa de un cuadrado al siguiente sin que nada se haya multiplicado."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

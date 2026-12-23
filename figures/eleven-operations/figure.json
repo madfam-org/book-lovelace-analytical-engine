@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eleven-operations",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/344",
+  "minHeightPx": 500,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "system": {
+      "type": "enum",
+      "values": [
+        "first",
+        "second",
+        "third"
+      ],
+      "default": "first"
+    },
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 11,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-coefficients",
+      "label": {
+        "en": "The six coefficients are on the first six columns; the rest are empty.",
+        "es-MX": "Los seis coeficientes están en las seis primeras columnas; las demás están vacías."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/the-coefficients.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-products",
+      "label": {
+        "en": "After six multiplications the data are at zero and the six products wait.",
+        "es-MX": "Tras seis multiplicaciones los datos están en cero y los seis productos esperan."
+      },
+      "params": {
+        "step": 6
+      },
+      "file": "plates/the-products.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-solution",
+      "label": {
+        "en": "After the eleventh operation only the results are left: x = 2, y = 3.",
+        "es-MX": "Tras la undécima operación sólo quedan los resultados: x = 2, y = 3."
+      },
+      "params": {
+        "step": 11
+      },
+      "file": "plates/the-solution.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two equations, and the seventeen columns of the engine. Six columns hold the coefficients. Six multiplications, three subtractions and two divisions leave x and y on the last two columns, and every other column at zero.",
+      "es-MX": "Dos ecuaciones y las diecisiete columnas de la máquina. Seis columnas tienen los coeficientes. Seis multiplicaciones, tres restas y dos divisiones dejan x y y en las dos últimas columnas, y todas las demás en cero."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

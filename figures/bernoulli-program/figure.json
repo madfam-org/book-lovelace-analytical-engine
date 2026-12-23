@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bernoulli-program",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/372",
+  "minHeightPx": 560,
+  "maxPayloadKb": 96,
+  "parameters": {
+    "n": {
+      "type": "number",
+      "min": 1,
+      "max": 5,
+      "default": 4,
+      "step": 1
+    },
+    "table": {
+      "type": "enum",
+      "values": [
+        "corrected",
+        "printed"
+      ],
+      "default": "corrected"
+    },
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 60,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-data",
+      "label": {
+        "en": "Before the first card: 1, 2 and n = 4 are on the first three columns, and B₁, B₃ and B₅ on the columns for results.",
+        "es-MX": "Antes de la primera tarjeta: 1, 2 y n = 4 están en las tres primeras columnas, y B₁, B₃ y B₅ en las de resultados."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/the-data.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-first-term",
+      "label": {
+        "en": "After six cards the thirteenth column holds the first term, −7/18.",
+        "es-MX": "Tras seis tarjetas, la columna trece tiene el primer término, −7/18."
+      },
+      "params": {
+        "step": 6
+      },
+      "file": "plates/the-first-term.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-cycle",
+      "label": {
+        "en": "The cards have gone back once: card 13 acts for the second time.",
+        "es-MX": "Las tarjetas ya regresaron una vez: la 13 actúa por segunda ocasión."
+      },
+      "params": {
+        "step": 24
+      },
+      "file": "plates/the-cycle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-number",
+      "label": {
+        "en": "After thirty-six operations the sum is 1/30, so B₇ = −1/30.",
+        "es-MX": "Tras treinta y seis operaciones la suma es 1/30, así que B₇ = −1/30."
+      },
+      "params": {
+        "step": 36
+      },
+      "file": "plates/the-number.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The columns of the engine and the row of operation-cards. Each card reads two columns, works on them, and writes the result. The cards from 13 to 23 go back and act again, once for each further number.",
+      "es-MX": "Las columnas de la máquina y la fila de tarjetas de operación. Cada tarjeta lee dos columnas, opera y escribe el resultado. Las tarjetas de la 13 a la 23 regresan y actúan otra vez por cada número más."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "memoirs-1843",
+    "type": "article-journal",
+    "title": "Sketch of the Analytical Engine invented by Charles Babbage, Esq.",
+    "author": [
+      {
+        "family": "Menabrea",
+        "given": "Luigi Federico"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Lovelace",
+        "given": "Ada"
+      }
+    ],
+    "container-title": "Scientific Memoirs, Selected from the Transactions of Foreign Academies of Science and Learned Societies",
+    "volume": "3",
+    "page": "666-731",
+    "publisher": "Richard and John E. Taylor",
+    "publisher-place": "London",
+    "issued": {
+      "date-parts": [
+        [
+          1843
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gutenberg-75107",
+    "type": "webpage",
+    "title": "Sketch of the Analytical Engine invented by Charles Babbage, Esq. (transcription no. 75107)",
+    "publisher": "Project Gutenberg",
+    "URL": "https://www.gutenberg.org/ebooks/75107",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fourmilab-sketch",
+    "type": "webpage",
+    "title": "Sketch of the Analytical Engine (transcription)",
+    "publisher": "Fourmilab",
+    "URL": "https://www.fourmilab.ch/babbage/sketch.html"
+  }
+]
